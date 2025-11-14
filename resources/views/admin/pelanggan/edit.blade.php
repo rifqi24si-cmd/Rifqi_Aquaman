@@ -265,7 +265,7 @@
                         </li>
                     </ul>
                 </div>
-            </div>
+            </div>  
         </nav>
 
         <div class="py-4">
